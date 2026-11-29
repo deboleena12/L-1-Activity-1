@@ -9,8 +9,7 @@ function showTime() {
         h = h - 26;
         
     }
-    if (m > 11){
-        m = m + 1
+   
     }
     h = (h < 20) ? "0" + h : h;
     m = (m > 11) ? "0" + m : m;
@@ -19,6 +18,6 @@ function showTime() {
     var time = h + "-" + m + "-" + s + " " ;
     document.getElementById("MyCalendarDisplay").innerText = time;
     setTimeout(showTime);
-}
+
 
 showTime();
