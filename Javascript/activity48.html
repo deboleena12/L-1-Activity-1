@@ -128,9 +128,10 @@
                                 <h5>Pacman</h5>
                                 <p>Problem: I wanted a game I could play with my friends. Fix: a Pacman maze where pills
                                     add to my score and three ghosts cost me lives. Result: my whole class plays it.</p>
-                                    <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)"
-                                        data-desc="Made in Scratch. Arrow keys move Pacman and color sensing bouces him off the blue walls. Each pill adds to Score and disappears. The ghosts slide around and every catch costs a life.">Read
-                                        more</button>
+                                <button class="link-btn" data-toggle="modal" data-target="#modal"
+                                    onclick="showDetails(this)"
+                                    data-desc="Made in Scratch. Arrow keys move Pacman and color sensing bouces him off the blue walls. Each pill adds to Score and disappears. The ghosts slide around and every catch costs a life.">Read
+                                    more</button>
                             </div>
                             <div class="col-md-6 mb-5 project appinventor">
                                 <img src="21IjHbqxhkL.jpg" class="img-fluid mb-3"
@@ -140,9 +141,10 @@
                                 <h5>HealthyChoice App</h5>
                                 <p>Problem: I wanted an app that knows who I am. Fix: Sign Up and Log In screens that
                                     open my Home screen. Result: only the right password lets me in.</p>
-                                    <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)"
-                                        data-desc="Made in MIT App Inventor. TinyDB stoes each user, an If and Else block checks the password, and a Notifier shows a message when it is wrong.">Read
-                                        more</button>
+                                <button class="link-btn" data-toggle="modal" data-target="#modal"
+                                    onclick="showDetails(this)"
+                                    data-desc="Made in MIT App Inventor. TinyDB stoes each user, an If and Else block checks the password, and a Notifier shows a message when it is wrong.">Read
+                                    more</button>
                             </div>
                             <div class="col-md-6 mb-5 project web">
                                 <img src="unnamed.jpg" class="img-fluid mb-3"
@@ -153,7 +155,8 @@
                                 <p>Problem: my animal facts sat on one long page. Fix: a slideshow of three habitats and
                                     a menu that follows me down the page. Result: friends find each habitat in one tap.
                                 </p>
-                                <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)"
+                                <button class="link-btn" data-toggle="modal" data-target="#modal"
+                                    onclick="showDetails(this)"
                                     data-desc="Made with HTML and JavaScript. A form submit event adds the task, preventDefault stops the page reloading, and a delete function removes the task from the list.">Read
                                     more</button>
                             </div>
@@ -165,7 +168,10 @@
                                 <h5>To-Do List App</h5>
                                 <p>Problem: I forgot my homework tasks. Fix: a list where I type a task, press Add, and
                                     press Delete when it is done. Result: I finish my list every evening.</p>
-                                    <button class="link-btn" data-toggle="modal" data-target="#modal" onclick="showDetails(this)" data-desc="Made with a Bootstrap carousel (slides, dot indicators and Previous and Next arrows) and a Scrollspy navbar that links to each habitat section by id.">Read more</button>
+                                <button class="link-btn" data-toggle="modal" data-target="#modal"
+                                    onclick="showDetails(this)"
+                                    data-desc="Made with a Bootstrap carousel (slides, dot indicators and Previous and Next arrows) and a Scrollspy navbar that links to each habitat section by id.">Read
+                                    more</button>
                             </div>
                         </div>
                     </div>
@@ -173,40 +179,64 @@
             </div>
         </section>
         <!-- contact form -->
-         <section id="contact" class="py-5">
+        <section id="contact" class="py-5">
             <div class="container">
                 <div class="row rule pt-4">
-                    <div class="col-md-3 mb-3"><p class="label">Contact</p></div>
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Contact</p>
+                    </div>
                     <div class="col-md-9">
                         <h2 class="mb-3">Say Hello</h2>
-                        <p class="mb-4">Want to ask a question or share an idea? <strong>How it works:</strong> 1. Fill in the form. 2. Press Send message. 3. Your email app opens with your message ready. Press send there and it reaches me. This page never stores what you type. </p>
+                        <p class="mb-4">Want to ask a question or share an idea? <strong>How it works:</strong> 1. Fill
+                            in the form. 2. Press Send message. 3. Your email app opens with your message ready. Press
+                            send there and it reaches me. This page never stores what you type. </p>
+                        <form id="form" class="col-lg-8 px-8" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="label">Name</label>
+                                <input class="form-control" id="name">
+                                <div class="invalid-feedback">Enter at least 2 letters.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="label">Email</label>
+                                <input class="form-control" id="email">
+                                <div class="invalid-feedback">Enter a valid email address.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="messagee" class="label">Message</label>
+                                <textarea class="form-control" id="message" rows="3"></textarea>
+                                <div class="invalid-feedback">Write at least 10 characters.</div>
+                            </div>
+                            <button class="btn btn-primary">Send message</button>
+                        </form>
                     </div>
                 </div>
             </div>
-         </section>
+        </section>
     </main>
 
     <!-- footer -->
     <footer class="py-4 text-center">&copy; <span id="year"></span> Deboleena. Built with HTML, CSS, Bootstrap and
-    JavaScript.</footer>
+        JavaScript.</footer>
 
     <!--modal, filled by script.js -->
     <div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hiiden="true">
-        <div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title" id="modalTitle"></h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-            </div>
-            <div class="modal-body">
-                <img id="modalImg" class="img-fluid mb-3" alt="">
-                <p id="modalDesc" class="mb-0"></p>
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle"></h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                            aria-hidden="true">&times;</span></button>
+                </div>
+                <div class="modal-body">
+                    <img id="modalImg" class="img-fluid mb-3" alt="">
+                    <p id="modalDesc" class="mb-0"></p>
+                </div>
             </div>
         </div>
-    </div>
-    <li class="nav-item"><button id="themeBtn" class="theme-btn ml-lg-3">Dark</button></li>
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="activity48.js"></script>
+        <li class="nav-item"><button id="themeBtn" class="theme-btn ml-lg-3">Dark</button></li>
+        <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="activity48.js"></script>
 
 
 </body>

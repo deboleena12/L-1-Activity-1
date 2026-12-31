@@ -29,5 +29,25 @@ themeBtn.addEventListener('click', function () {
     localStorage.setItem('theme', dark ? 'dark' : 'light');
 });
 
+// contact form. Check each field, then open the visitor's email app
+const MY_EMAIL = 'your.email@example.com';  // change this to an address an adult agrees to show 
+const form = document.getElementById('form');
+const nameBox = document.getElementById('name');
+const emailBox = document.getElementById('email');
+const messageBox = document.getElementById('message');
+
+form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const nameOK = nameBox.value.trim().length >= 2;
+    const emailOK = emailBox.value.includes('@');
+    const messageOK = messageBox.value.trim().length >= 10;
+    nameBox.classList.toggle('is-invalid', !nameOK);
+    emailBox.classList.toggle('is-invalid', !emailOK);
+    messageBox.classList.toggle('is-invalid', !messageOK);
+    if (nameOK && emailOK && messageOK) {
+        const subject = 'Portfolio message from ' + nameBox.value.trim();
+        const body =  messageBox.value.trim(); + ''
+    }
+})
 // footer year
 document.getElementById('year').textContent = new Date().getFullYear();
