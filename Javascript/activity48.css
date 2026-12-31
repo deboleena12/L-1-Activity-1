@@ -183,3 +183,43 @@ footer {
     color: var(--orange);
     font-weight: 600;
 }
+
+
+.theme-btn {
+    background: none;
+    border: 1px solid var(--orange);
+    border-radius: 8px;
+    color: var(--orange);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 4px 16px;
+}
+
+.modal-content {
+    background: var(--bg);
+    color: var(--text);
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.modal-header {
+    border-color: var(--line);
+}
+
+.close {
+    color: var(--text);
+    text-shadow: none;
+}
+
+body.dark {
+    --bg: #1a1a2e;
+    --tint: #1a1a2e;
+    --text: #ffffff;
+    --muted: #cccccc;
+    --line: #55556f;
+}
+
+body.dark .navbar-toggler-icon {
+    filter: invert(1);
+}

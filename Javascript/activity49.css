@@ -1,5 +1,5 @@
 :root {
-    --bg: #ffffff;
+--bg: #ffffff;
     --tint: #f7f0ea;
     --text: #333333;
     --muted: #666666;
@@ -30,27 +30,27 @@ h5,
 }
 
 h1 {
-    font-size: clamp (2.2rem, 5vw, 3.5rem);
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -1px;
-}
-
-.label {
-    font-size: 0.7rem;
+    font-size: clamp(2.2rem, 5vm, 3.5rem);
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--muted);
 }
 
-.h1 {
-    box-shadow: inset 0 -0.25em var(--brown);
+.label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0, 1em;
+    text-transform: uppercase;
+    color: var(--brown);
+}
+
+.hl {
+    box-shadow: inset 0 -0.25em var(--line);
 }
 
 .rule {
     border-top: 1px solid var(--line);
-
 }
 
 .navbar {
@@ -58,9 +58,8 @@ h1 {
     border-bottom: 1px solid var(--line);
 }
 
-.navbar-light .navbar-brand,
-.navbar-light .navbar-nav .nav-link,
-.navbar-light .nav-link:hover {
+.navbar-light .navbar-brand .navbar-light .navbar-nav .nav-link,
+.navbar-light .navbar-nav .nav-link:hover {
     color: var(--text);
     font-size: 0.9rem;
     font-weight: 600;
@@ -68,7 +67,7 @@ h1 {
 
 .navbar-light .navbar-nav .nav-link.active {
     color: var(--text);
-    box-shadow: inset 0-3px var(--brown);
+    box-shadow: inset 0 -3px var(--brown);
 }
 
 .btn {
@@ -85,11 +84,11 @@ h1 {
 
 .btn-primary:hover {
     background: #6f4e37;
-    border-color: #6f4e37;
+    border: #6f4e37;
 }
 
 .btn-outline-primary {
-    border-color: var(--brown);
+    border-color: var(--br);
     color: var(--brown);
     background: var(--bg);
 }
@@ -107,6 +106,29 @@ header {
 footer {
     border-top: 1px solid var(--line);
     color: var(--muted);
+}
+
+.big {
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+.project img {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.project:hover img {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project p {
+    color: var(--muted);
+}
+
+.project .label {
+    padding-left: 8px;
+    border-left: 4px solid var(--brown);
 }
 
 .timeline li {
@@ -131,7 +153,73 @@ footer {
     color: var(--muted);
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 72px;
+/* filter, Details pop-up, theme button and dark mode (only the colour change) */
+.filter-scratch .project:not(.scratch),
+.filter-appinventor .project:not(.appinventor),
+.filter-web .project:not(.web) {
+    display: none;
+}
+
+#filters button {
+    margin: 0 8px 8px 0;
+    padding: 6px 18px;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 9999px;
+    color: var(--text);
+    font-weight: 600;
+}
+
+#filters button.active {
+    background: var(--brown);
+    border-color: var(--brown);
+    color: #fff;
+}
+
+.link-btn {
+    padding: 0;
+    background: none;
+    border: 0;
+    color: var(--brown);
+    font-weight: 600;
+}
+
+
+.theme-btn {
+    background: none;
+    border: 1px solid var(--brown);
+    border-radius: 8px;
+    color: var(--brown);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 4px 16px;
+}
+
+.modal-content {
+    background: var(--bg);
+    color: var(--text);
+    border: 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.modal-header {
+    border-color: var(--line);
+}
+
+.close {
+    color: var(--text);
+    text-shadow: none;
+}
+
+body.dark {
+    --bg: #1a1a2e;
+    --tint: #1a1a2e;
+    --text: #ffffff;
+    --muted: #cccccc;
+    --line: #55556f;
+}
+
+body.dark .navbar-toggler-icon {
+    filter: invert(1);
 }
